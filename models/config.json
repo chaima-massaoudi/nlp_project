@@ -1,0 +1,16 @@
+{
+  "model_name": "distilbert-base-uncased",
+  "num_labels": 8,
+  "emotion_labels": [
+    "anger",
+    "disgust",
+    "fear",
+    "joy",
+    "love",
+    "neutral",
+    "sadness",
+    "surprise"
+  ],
+  "max_length": 128,
+  "threshold": 0.5
+}
